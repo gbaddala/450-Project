@@ -1,4 +1,4 @@
-# Has U.S. Gasoline Use Recovered from COVID-19? A Bayesian Hierarchical Analysis
+# Has U.S. Gasoline Use Recovered from COVID-19 A Bayesian Hierarchical Analysis
 
 Bayesian analysis with MCMC of per-person transportation gasoline use in the 50 U.S. states, 2000–2024.
 
