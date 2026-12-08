@@ -20,23 +20,6 @@ U.S. Energy Information Administration (EIA), *State Energy Data System (SEDS) 1
 - Response: gallons per person = MGACP / TPOPP × 42, modeled on the log scale
 - 50 states × 25 years = 1,250 observations (U.S. total and DC excluded)
 
-## How to run
-
-Requirements: R (tested with R 4.5.2) and the packages `tidyverse`, `brms` (Stan backend `rstan`), `bayesplot`, `posterior`, `loo`.
-
-```r
-install.packages(c("tidyverse", "brms", "bayesplot", "posterior", "loo"))
-```
-
-**Windows:** Stan needs a C++ compiler. Install **Rtools** for your R version (Rtools45 for R 4.5.x) from <https://cran.r-project.org/bin/windows/Rtools/>, then restart R. **Mac:** install the Xcode command line tools (`xcode-select --install`).
-
-**Easiest way (any OS):** open `450-Project.Rproj` in RStudio, which sets the working folder, then run `source("run_all.R")` in the console.
-
-Then, from this folder:
-
-```bash
-Rscript run_all.R
-```
 
 The first run takes about 5–10 minutes because Stan compiles the models. The fitted models are saved in `output/fits/`, and later runs load them instead of refitting. To refit from scratch, delete `output/fits/`.
 
