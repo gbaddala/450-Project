@@ -37,16 +37,6 @@ p_states <- ggplot(gas, aes(year, gas_gal_pp, group = state)) +
   labs(title = "Gasoline use per person: 50 states (grey) and average (red)",
        x = "Year", y = "Gallons per person per year")
 ggsave("figures/02_states_2000_2024.png", p_states, width = 9, height = 5, dpi = 200)
-
-p_hist <- gas |>
-  select(`Gallons per person` = gas_gal_pp, `log(Gallons per person)` = log_gas_pp) |>
-  pivot_longer(everything()) |>
-  ggplot(aes(value)) +
-  geom_histogram(bins = 35, fill = "steelblue", colour = "white") +
-  facet_wrap(~name, scales = "free") +
-  labs(title = "Response variable", x = NULL, y = "Count")
-ggsave("figures/03_response_histogram.png", p_hist, width = 9, height = 4, dpi = 200)
-
 summary_tbl <- gas |>
   summarise(
     states = n_distinct(state), years = n_distinct(year), observations = n(),

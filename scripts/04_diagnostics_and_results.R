@@ -50,11 +50,6 @@ fix_tbl <- tibble(
 write_csv(fix_tbl, "output/diagnostics_run1_vs_final.csv")
 print(fix_tbl)
 
-p_rhat <- mcmc_rhat(rhat(m_main)) + labs(title = "R-hat for all parameters (all < 1.01)")
-ggsave_("05_rhat_all.png", p_rhat, 8, 4)
-p_neff <- mcmc_neff(neff_ratio(m_main)) + labs(title = "Effective sample size ratio, all parameters")
-ggsave_("06_ess_ratio_all.png", p_neff, 8, 4)
-
 set.seed(450)
 yrep_prior <- exp(posterior_predict(m_prior, ndraws = 200))
 p_priorpc <- tibble(gal = c(yrep_prior)) |>
@@ -67,11 +62,6 @@ p_priorpc <- tibble(gal = c(yrep_prior)) |>
        subtitle = "Grey = simulated from priors only, red = observed data",
        x = "Gallons per person per year (log scale)", y = NULL)
 ggsave_("07_prior_predictive.png", p_priorpc)
-
-p_ppc <- pp_check(m_main, ndraws = 100) +
-  labs(title = "Posterior predictive check", subtitle = "Light lines = 100 simulated datasets, dark = observed",
-       x = "log(gallons per person)")
-ggsave_("08_ppc_density.png", p_ppc)
 
 yrep <- exp(posterior_predict(m_main, ndraws = 1000))
 yr_idx <- split(seq_len(nrow(gas)), gas$year)
