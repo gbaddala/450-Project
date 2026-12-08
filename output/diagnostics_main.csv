@@ -1,0 +1,8 @@
+parameter,mean,rhat,ess_bulk,ess_tail
+alpha (national baseline),6.109,1.008,750.238,1657.446
+theta1 (trend per decade),-0.055,1.001,2135.994,4275.945
+theta2 (COVID 2020),-0.135,1,23865.965,12474.049
+theta3 (post-COVID 2021-24),-0.041,1,22945.551,13680.699
+tau_alpha (state baseline SD),0.151,1.001,1701.51,3164.488
+tau_theta (state trend SD),0.042,1,3302.326,5196.398
+sigma (noise),0.036,1,17606.857,10660.178

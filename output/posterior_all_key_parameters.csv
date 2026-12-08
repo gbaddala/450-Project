@@ -1,0 +1,8 @@
+variable,mean,median,2.5%,97.5%,parameter
+b_Intercept,6.109,6.109,6.068,6.152,alpha (national baseline)
+b_year_c,-0.055,-0.055,-0.067,-0.042,theta1 (trend per decade)
+b_covid2020,-0.135,-0.135,-0.146,-0.124,theta2 (COVID 2020)
+b_post_covid,-0.041,-0.041,-0.048,-0.033,theta3 (post-COVID 2021-24)
+sd_state__Intercept,0.151,0.15,0.125,0.185,tau_alpha (state baseline SD)
+sd_state__year_c,0.042,0.042,0.034,0.052,tau_theta (state trend SD)
+sigma,0.036,0.036,0.034,0.037,sigma (noise)

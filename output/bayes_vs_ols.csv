@@ -1,0 +1,13 @@
+model,parameter,estimate,lower95,upper95
+Bayesian hierarchical (main),theta1,-0.055,-0.067,-0.042
+Bayesian hierarchical (main),theta2,-0.135,-0.146,-0.124
+Bayesian hierarchical (main),theta3,-0.041,-0.048,-0.033
+Bayesian pooled,theta1,-0.055,-0.072,-0.038
+Bayesian pooled,theta2,-0.134,-0.18,-0.086
+Bayesian pooled,theta3,-0.04,-0.072,-0.009
+OLS pooled,theta1,-0.055,-0.071,-0.038
+OLS pooled,theta2,-0.135,-0.182,-0.088
+OLS pooled,theta3,-0.041,-0.072,-0.009
+OLS separate line per state,theta1,-0.055,NA,NA
+OLS separate line per state,theta2,-0.135,-0.146,-0.124
+OLS separate line per state,theta3,-0.041,-0.048,-0.033

@@ -1,0 +1,8 @@
+output/fits/
+output/*.txt
+!output/session_info.txt
+.Rproj.user/
+.Rhistory
+.RData
+.DS_Store
+Thumbs.db

@@ -1,0 +1,3 @@
+run,rhat_intercept,ess_intercept
+"Run 1: 1,000 draws/chain",1.026,204
+"Final: 4,000 draws/chain",1.008,750

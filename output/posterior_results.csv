@@ -1,0 +1,4 @@
+question,parameter,mean_log,median_log,l95_log,u95_log,pct_mean,pct_l95,pct_u95,prob_negative
+RQ1 Long-term trend (per decade),theta1,-0.055,-0.055,-0.067,-0.042,-5.31,-6.482,-4.125,1
+RQ2 COVID drop in 2020,theta2,-0.135,-0.135,-0.146,-0.124,-12.641,-13.601,-11.662,1
+RQ3 Post-COVID shift (2021-24),theta3,-0.041,-0.041,-0.048,-0.033,-3.971,-4.669,-3.273,1
